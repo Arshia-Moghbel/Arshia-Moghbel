@@ -1,3 +1,10 @@
 # macOS
 .DS_Store
 **/.DS_Store
+
+# Common editor and local configuration files
+.idea/
+.vscode/
+.env
+.env.*
+!.env.example
